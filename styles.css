@@ -1,0 +1,55 @@
+css
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+input[type="text"] {
+    padding: 5px;
+    margin: 0 10px;
+}
+
+.slider {
+    display: flex;
+    overflow-x: auto;
+}
+
+.category-card {
+    min-width: 200px;
+    margin: 10px;
+    background: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.movie-card {
+    margin: 10px;
+    display: inline-block;
+    text-align: center;
+}
+
+.movie-info {
+    display: flex;
+    align-items: center;
+}
+
+.movie-info img {
+    width: 150px;
+    margin-right: 20px;
+}
